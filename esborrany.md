@@ -14,3 +14,4 @@ Volem crear un club de "Retro Gaming" on poder emular jocs antics, bloquejats i 
 Volíem jugar un joc pero estava bloquejat, per això hem decidit fer aquesta pàgina web perque tot el món que no pugui jugar a aquests jocs que no estan disponibles, puguin disfrutar com nosaltres aquesta diversió de jugar als seus jocs.
 ###### Disseny Projecte
   ![Disseny Projecte](DissenyGraficProjecte.excalidraw.png) 
+ Fet per: David i Neal
