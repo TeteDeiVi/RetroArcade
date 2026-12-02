@@ -11,4 +11,4 @@ En aquest projecte els components se interrelacionen en diferents punts, tenim l
 
 En aquest projecte participen diferents persones. D'una banda, hi ha els usuaris, que entren a la pàgina per jugar. D'altra banda, hi ha els administradors, que s'encarreguen de controlar els jocs i mantenir la pàgina en bon estat. També hi ha l'equip de màrqueting, que fa publicitat per donar a conèixer el club, i els administradors, que ajuden a solucionar problemes i a fer millores. Tots tenen un paper important perquè el projecte pugui funcionar i els usuaris gaudeixin de l'experiència.
 
-![Sistema Disseny](/DissenyGraficProjecte.excalidraw.png)
+![Sistema Disseny](/SISTEMA_excalidraw.png)
